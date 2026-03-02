@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FAST PM3 ELA (Grades 9–10) + Writing – Study Guide</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Blueprint-aligned study site for Florida FAST PM3 ELA Reading (Grades 9–10) and B.E.S.T. Writing. Includes tech-enhanced item practice and a writing timer." />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-circle" aria-hidden="true">F</div>
+      <div>
+        <h1>FAST PM3 ELA Coach</h1>
+        <p class="subtitle">Grades 9–10 Reading • B.E.S.T. Writing</p>
+      </div>
+    </div>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="grade9.html">Grade 9 Reading</a>
+      <a href="grade10.html">Grade 10 Reading</a>
+      <a href="writing.html">B.E.S.T. Writing</a>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <h2>Get PM3‑ready in a calm, blue space</h2>
+      <p>
+        Practice with item types you’ll see on test day (Selectable Hot Text, Multiselect, Evidence‑Based Selected Response, Table Match) and build confidence across the ELA reporting categories. This site mirrors Florida’s FAST blueprints and tools for Grades 9–10 and includes a simple B.E.S.T. Writing practice lab.
+      </p>
+      <div class="cta-row">
+        <a class="button primary" href="grade9.html">Start Grade 9</a>
+        <a class="button primary" href="grade10.html">Start Grade 10</a>
+        <a class="button outline" href="writing.html">Open Writing Lab</a>
+      </div>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h3>What’s covered (Reading)</h3>
+        <ul>
+          <li>Reading Prose & Poetry (theme, POV, structure)</li>
+          <li>Reading Informational Text (central idea, purpose, argument)</li>
+          <li>Across Genres & Vocabulary (paraphrase, summarizing, morphology, context)</li>
+        </ul>
+        <p class="note">Weights follow Florida’s grade‑level blueprints; every PM window samples the full blueprint.</p>
+      </article>
+
+      <article class="card">
+        <h3>Item types you’ll practice</h3>
+        <p>Multiple Choice and technology‑enhanced items: Selectable Hot Text, Multiselect, Evidence‑Based Selected Response (EBSR), Table Match, GRID‑like interactions.</p>
+      </article>
+
+      <article class="card">
+        <h3>Authentic links</h3>
+        <p>
+          Practice on the state portal (Released Tests/Sample Items) and review blueprints and reporting categories.
+        </p>
+        <ul class="link-list">
+          <li><a href="https://flfast.org/" target="_blank" rel="noopener">Florida Statewide Assessments Portal</a></li>
+          <li><a href="https://flfast.org/content/contentresources/en/Accessing%20the%202025%20Statewide%20Assessments%20Released%20Tests_508.pdf" target="_blank" rel="noopener">How to access Released Tests</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="disclaimer">
+      <h3>Friendly note</h3>
+      <p>
+        This study site is aligned to Florida’s B.E.S.T. standards and FAST PM blueprints, but it is not an official FDOE product. Item content here is original and for practice only.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 FAST PM3 ELA Coach · Crafted for Grades 9–10 · Blue theme</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grade 9 – FAST PM3 ELA Reading Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-circle" aria-hidden="true">9</div>
+      <div>
+        <h1>Grade 9 – ELA Reading</h1>
+        <p class="subtitle">Blueprint‑aligned practice (PM3 focus)</p>
+      </div>
+    </div>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a aria-current="page">Grade 9</a>
+      <a href="grade10.html">Grade 10</a>
+      <a href="writing.html">Writing</a>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero compact">
+      <h2>Practice Sets by Reporting Category</h2>
+      <p>Select a set below. Each includes a mix of item types (Hot Text, Multiselect, EBSR, Table Match) and timed options.</p>
+      <div class="cta-row">
+        <button class="button small outline" data-start-timed="g9_mixed_1">Start 12‑item Timed Set</button>
+        <button class="button small" data-start-set="g9_mixed_1">Start Untimed Set</button>
+      </div>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h3>Reading Prose & Poetry</h3>
+        <p>Theme, perspective, structure, figurative language.</p>
+        <button class="button primary" data-start-set="g9_lit_1">Start Set</button>
+      </article>
+
+      <article class="card">
+        <h3>Reading Informational Text</h3>
+        <p>Central idea, purpose/perspective, argument & evidence.</p>
+        <button class="button primary" data-start-set="g9_info_1">Start Set</button>
+      </article>
+
+      <article class="card">
+        <h3>Across Genres & Vocabulary</h3>
+        <p>Paraphrasing, summarizing, comparative reading, morphology & context.</p>
+        <button class="button primary" data-start-set="g9_across_1">Start Set</button>
+      </article>
+    </section>
+
+    <section id="practice-root" class="practice-root" aria-live="polite"></section>
+
+    <section class="disclaimer">
+      <h3>Reminder</h3>
+      <p>Use this for study; for authentic interface exposure, try the state’s Sample/Released Tests via the portal.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 FAST PM3 ELA Coach</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // -------- Grade 9 Item Bank (sample/demo) --------
+    // Each item follows a simple schema consumed by script.js
+
+    const G9_ITEMS = {
+      g9_lit_1: [
+        {
+          id: "g9_lit1_passage",
+          type: "passage",
+          title: "Short Prose Passage",
+          text: `The courtyard was still except for the fountain’s patient thread of water. 
+Marcus paused at the gate, letting the quiet press against him like a cool cloth. 
+He had rehearsed a dozen greetings, but when he saw the tiny fern rooted between two stones, 
+he understood: the right words would have to grow there, slowly, from what was living.`,
+          meta: { genre: "literary" }
+        },
+        {
+          id: "g9_lit1_q1",
+          type: "mc",
+          stem: "Which statement expresses the central theme of the passage?",
+          choices: [
+            "Silence can feel heavier than noise.",
+            "Patience and authenticity lead to genuine expression.",
+            "Nature always retakes human spaces.",
+            "Memorization is better than improvisation."
+          ],
+          answer: 1,
+          rationale: "Marcus realizes that the 'right words' must grow slowly and authentically, suggesting patience and genuineness."
+        },
+        {
+          id: "g9_lit1_q2",
+          type: "hottext",
+          stem: "Select TWO phrases that best develop the theme.",
+          mode: "multi",
+          sourceTextRef: "g9_lit1_passage",
+          selectable: [
+            "the fountain’s patient thread of water",
+            "letting the quiet press against him",
+            "He had rehearsed a dozen greetings",
+            "the tiny fern rooted between two stones",
+            "the right words would have to grow there, slowly"
+          ],
+          correct: [0, 4],
+          rationale: "‘patient thread’ and ‘grow… slowly’ reinforce patience/authentic growth."
+        },
+        {
+          id: "g9_lit1_q3",
+          type: "ebsr",
+          stemA: "Part A: What is Marcus’s point of view at the end?",
+          choicesA: [
+            "Confidence that his rehearsed lines are perfect",
+            "Frustration that he cannot speak at all",
+            "Recognition that sincerity matters more than rehearsal",
+            "Indifference about the meeting"
+          ],
+          answerA: 2,
+          stemB: "Part B: Which evidence best supports the answer to Part A?",
+          choicesB: [
+            "“The courtyard was still…”",
+            "“He had rehearsed a dozen greetings…”",
+            "“he understood: the right words would have to grow there, slowly”",
+            "“he saw the tiny fern rooted between two stones”"
+          ],
+          answerB: 2,
+          rationale: "Part A: sincerity > rehearsal; Part B: ‘grow there, slowly’ proves the realization."
+        }
+      ],
+
+      g9_info_1: [
+        {
+          id: "g9_info_passage",
+          type: "passage",
+          title: "Informational Passage – Coastal Dunes",
+          text: `Coastal dunes act as living barriers, absorbing storm surge and wind. 
+While dunes shift naturally, human pathways can carve channels that accelerate erosion. 
+Many communities now install boardwalks and plant native grasses. 
+These measures do not freeze dunes in place; rather, they guide their movement to protect both habitat and homes.`,
+          meta: { genre: "informational" }
+        },
+        {
+          id: "g9_info_q1",
+          type: "mc",
+          stem: "What is the author’s primary purpose?",
+          choices: [
+            "To criticize beach tourism",
+            "To explain dune functions and justify protective measures",
+            "To argue that dunes should be left entirely alone",
+            "To describe the history of coastal cities"
+          ],
+          answer: 1,
+          rationale: "Explains how dunes work and why boardwalks/native plants are used."
+        },
+        {
+          id: "g9_info_q2",
+          type: "multiselect",
+          stem: "Select TWO sentences that best support the author’s purpose.",
+          choices: [
+            "Coastal dunes act as living barriers, absorbing storm surge and wind.",
+            "While dunes shift naturally, human pathways can carve channels that accelerate erosion.",
+            "Many communities now install boardwalks and plant native grasses.",
+            "These measures do not freeze dunes in place; rather, they guide their movement to protect both habitat and homes.",
+            "Beach attendance has increased 12% in the last decade."
+          ],
+          answers: [2, 3],
+          rationale: "Boardwalks/planting and the idea of guiding movement support the justification."
+        },
+        {
+          id: "g9_info_q3",
+          type: "tablematch",
+          stem: "Match each term with the best description.",
+          rows: ["Boardwalks", "Native grasses", "Human pathways"],
+          cols: ["Reduce erosion by channeling foot traffic", "Anchor sand with root systems", "Create channels that accelerate erosion"],
+          correct: [0, 1, 2]
+        }
+      ],
+
+      g9_across_1: [
+        {
+          id: "g9_across_q1",
+          type: "mc",
+          stem: "In the phrase “living barriers,” the word “living” most nearly means:",
+          choices: ["alive and conscious", "changing and dynamic", "artificially constructed", "weak or temporary"],
+          answer: 1,
+          rationale: "Here ‘living’ contrasts with fixed walls—implies change/dynamism."
+        },
+        {
+          id: "g9_across_q2",
+          type: "multiselect",
+          stem: "Select TWO roots that help determine the meaning of ‘erosion’.",
+          choices: ["e‑ (out)", "ros/rod‑ (gnaw, wear)", "‑ion (act/state)", "phon‑ (sound)"],
+          answers: [1, 2],
+          rationale: "ros/rod = wear; ‑ion = act/state."
+        },
+        {
+          id: "g9_across_q3",
+          type: "hottext-inline",
+          stem: "Paraphrase this claim in 12–20 words: “Guided dune movement can protect habitat and homes.”",
+          placeholder: "Type your paraphrase… (12–20 words)",
+          minWords: 12,
+          maxWords: 20
+        }
+      ],
+
+      g9_mixed_1: [] // will be auto-compiled below
+    };
+
+    // Build a 12-item mixed set pulling from all banks above
+    (function buildG9Mixed() {
+      const all = [...G9_ITEMS.g9_lit_1, ...G9_ITEMS.g9_info_1, ...G9_ITEMS.g9_across_1]
+        .filter(it => it.type !== "passage");
+      // pick first 12 for demo; you can randomize
+      const selection = all.slice(0, 12);
+      G9_ITEMS.g9_mixed_1 = selection;
+    })();
+
+    // register with app runtime
+    window.__APP_ITEM_BANK__ = Object.assign(window.__APP_ITEM_BANK__ || {}, G9_ITEMS);
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grade 10 – FAST PM3 ELA Reading Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-circle" aria-hidden="true">10</div>
+      <div>
+        <h1>Grade 10 – ELA Reading</h1>
+        <p class="subtitle">Blueprint‑aligned practice (PM3 focus)</p>
+      </div>
+    </div>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="grade9.html">Grade 9</a>
+      <a aria-current="page">Grade 10</a>
+      <a href="writing.html">Writing</a>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero compact">
+      <h2>Practice Sets by Reporting Category</h2>
+      <p>Each set mixes authentic item types and 10th‑grade complexity (argument, rhetorical craft, cross‑text analysis).</p>
+      <div class="cta-row">
+        <button class="button small outline" data-start-timed="g10_mixed_1">Start 12‑item Timed Set</button>
+        <button class="button small" data-start-set="g10_mixed_1">Start Untimed Set</button>
+      </div>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h3>Reading Prose & Poetry</h3>
+        <p>Rhetorical craft, figurative language, structural choices.</p>
+        <button class="button primary" data-start-set="g10_lit_1">Start Set</button>
+      </article>
+
+      <article class="card">
+        <h3>Reading Informational Text</h3>
+        <p>Claims, counterclaims, evidence & reasoning, tone & purpose.</p>
+        <button class="button primary" data-start-set="g10_info_1">Start Set</button>
+      </article>
+
+      <article class="card">
+        <h3>Across Genres & Vocabulary</h3>
+        <p>Compare/contrast ideas, evaluate arguments, academic vocabulary in context.</p>
+        <button class="button primary" data-start-set="g10_across_1">Start Set</button>
+      </article>
+    </section>
+
+    <section id="practice-root" class="practice-root" aria-live="polite"></section>
+
+    <section class="disclaimer">
+      <h3>Reminder</h3>
+      <p>Use this for study; for authentic interface exposure, try the state’s Sample/Released Tests via the portal.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 FAST PM3 ELA Coach</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // -------- Grade 10 Item Bank (sample/demo) --------
+    const G10_ITEMS = {
+      g10_lit_1: [
+        {
+          id: "g10_lit_passage",
+          type: "passage",
+          title: "Poem – ‘Blueprint’",
+          text:
+`We draft our days in pencil lines,
+erasures soft as fog at dawn.
+A single stroke—too dark, too sure—
+might fix what should be living.
+So let the plans be patient, blue,
+and let the rafters find their song.`,
+          meta: { genre: "poetry" }
+        },
+        {
+          id: "g10_lit_q1",
+          type: "mc",
+          stem: "Which statement best expresses the poem’s central idea?",
+          choices: [
+            "Precise plans guarantee success.",
+            "Flexibility allows life to develop authentically.",
+            "Confidence is better than uncertainty.",
+            "Tasks should always be completed quickly."
+          ],
+          answer: 1,
+          rationale: "The poem values patience and flexibility over rigid certainty (‘what should be living’)."
+        },
+        {
+          id: "g10_lit_q2",
+          type: "hottext",
+          stem: "Select TWO lines that most strongly reinforce the central idea.",
+          mode: "multi",
+          sourceTextRef: "g10_lit_passage",
+          selectable: [
+            "We draft our days in pencil lines,",
+            "erasures soft as fog at dawn.",
+            "A single stroke—too dark, too sure—",
+            "might fix what should be living.",
+            "So let the plans be patient, blue,"
+          ],
+          correct: [3, 4],
+          rationale: "‘fix what should be living’ warns against rigidity; ‘plans be patient, blue’ endorses flexibility."
+        },
+        {
+          id: "g10_lit_q3",
+          type: "ebsr",
+          stemA: "Part A: What is the speaker’s tone toward certainty?",
+          choicesA: ["admiring", "skeptical", "indifferent", "playful"],
+          answerA: 1,
+          stemB: "Part B: Which line best supports your answer?",
+          choicesB: [
+            "‘We draft our days in pencil lines,’",
+            "‘A single stroke—too dark, too sure—’",
+            "‘So let the plans be patient, blue,’",
+            "‘and let the rafters find their song.’"
+          ],
+          answerB: 1,
+          rationale: "‘too dark, too sure’ suggests skepticism toward rigid certainty."
+        }
+      ],
+
+      g10_info_1: [
+        {
+          id: "g10_info_passage",
+          type: "passage",
+          title: "Informational Passage – Urban Tree Canopies",
+          text: `In dense cities, tree canopies cool neighborhoods, reduce energy use, and filter pollutants. 
+Planting is straightforward; equity is not. Historical zoning and investment patterns have left some blocks treeless, 
+compounding heat risks for residents. Urban foresters argue that budgets should prioritize canopy expansion in the hottest, least‑shaded areas, 
+measuring success by temperature reductions rather than the number of trees alone.`,
+          meta: { genre: "informational" }
+        },
+        {
+          id: "g10_info_q1",
+          type: "mc",
+          stem: "Which claim does the author most clearly advance?",
+          choices: [
+            "Planting trees is too expensive for cities.",
+            "Canopy expansion should target the hottest, least‑shaded areas.",
+            "Tree counts are the best measure of success.",
+            "Planting is more important than maintenance."
+          ],
+          answer: 1,
+          rationale: "The passage emphasizes prioritizing hottest, least‑shaded areas and measuring by temperature reduction."
+        },
+        {
+          id: "g10_info_q2",
+          type: "multiselect",
+          stem: "Select TWO sentences that function as key reasoning/evidence for the claim.",
+          choices: [
+            "In dense cities, tree canopies cool neighborhoods, reduce energy use, and filter pollutants.",
+            "Planting is straightforward; equity is not.",
+            "Historical zoning and investment patterns have left some blocks treeless.",
+            "Measuring success by temperature reductions is controversial.",
+            "Urban foresters argue that budgets should prioritize canopy expansion…"
+          ],
+          answers: [2, 4],
+          rationale: "Historical inequities and expert recommendation support the targeting claim."
+        },
+        {
+          id: "g10_info_q3",
+          type: "tablematch",
+          stem: "Match each rhetorical move to its example from the passage.",
+          rows: ["Problem statement", "Cause", "Proposed solution", "Evaluation metric"],
+          cols: [
+            "Some blocks lack trees; heat risks compound.",
+            "Historical zoning/investment patterns.",
+            "Prioritize hottest, least‑shaded areas.",
+            "Use temperature reduction, not counts, to judge success."
+          ],
+          correct: [0, 1, 2, 3]
+        }
+      ],
+
+      g10_across_1: [
+        {
+          id: "g10_across_q1",
+          type: "mc",
+          stem: "In context, ‘canopies’ most nearly refers to:",
+          choices: ["awnings over storefronts", "upper layers of tree foliage", "painted roof panels", "streetlight arrays"],
+          answer: 1,
+          rationale: "In urban forestry, canopy = tree foliage cover."
+        },
+        {
+          id: "g10_across_q2",
+          type: "multiselect",
+          stem: "Select TWO words whose roots help define ‘equity’.",
+          choices: ["equi‑ (equal)", "‑ity (state/quality)", "aqua‑ (water)", "chrono‑ (time)"],
+          answers: [0, 1],
+          rationale: "equi = equal; ‑ity = state/quality."
+        },
+        {
+          id: "g10_across_q3",
+          type: "hottext-inline",
+          stem: "In 12–20 words, summarize the author’s recommendation and metric.",
+          placeholder: "Type your summary… (12–20 words)",
+          minWords: 12,
+          maxWords: 20
+        }
+      ],
+
+      g10_mixed_1: []
+    };
+
+    (function buildG10Mixed() {
+      const all = [...G10_ITEMS.g10_lit_1, ...G10_ITEMS.g10_info_1, ...G10_ITEMS.g10_across_1]
+        .filter(it => it.type !== "passage");
+      G10_ITEMS.g10_mixed_1 = all.slice(0, 12);
+    })();
+
+    window.__APP_ITEM_BANK__ = Object.assign(window.__APP_ITEM_BANK__ || {}, G10_ITEMS);
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>B.E.S.T. Writing Lab (Grades 4–10) – Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-circle" aria-hidden="true">W</div>
+      <div>
+        <h1>B.E.S.T. Writing Lab</h1>
+        <p class="subtitle">Argumentative & Informative/Explanatory • With 120‑minute timer</p>
+      </div>
+    </div>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="grade9.html">Grade 9</a>
+      <a href="grade10.html">Grade 10</a>
+      <a aria-current="page">Writing</a>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero compact">
+      <h2>Practice Prompts</h2>
+      <p>
+        Choose a prompt type. You’ll get a clean writing space, a word counter, and an optional <strong>120‑minute timer</strong> to simulate Florida’s session length. (Writing is state‑tested but not part of FAST PM progress monitoring.)
+      </p>
+      <div class="cta-row">
+        <button class="button primary" data-wtype="argument">Argumentative Prompt</button>
+        <button class="button primary" data-wtype="informative">Informative/Explanatory Prompt</button>
+        <button class="button outline" id="toggleTimer">Start 120‑min Timer</button>
+      </div>
+    </section>
+
+    <section id="writing-tools" class="cards">
+      <article class="card">
+        <h3>Quick Rubric (Student‑friendly)</h3>
+        <ul>
+          <li><strong>Focus & Claim/Thesis:</strong> Clear, relevant, sustained</li>
+          <li><strong>Evidence & Reasoning:</strong> Accurate, varied, explained</li>
+          <li><strong>Organization:</strong> Logical progression, effective transitions</li>
+          <li><strong>Style & Tone:</strong> Appropriate, precise word choice</li>
+          <li><strong>Conventions:</strong> Grammar, usage, punctuation, spelling</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Tips</h3>
+        <ul>
+          <li>Annotate the texts: claim, reasons, evidence</li>
+          <li>Plan quickly (5–7 minutes) before drafting</li>
+          <li>Use topic sentences and transitions</li>
+          <li>Explain how evidence supports the claim or topic</li>
+          <li>Leave 5+ minutes to revise for clarity and conventions</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="prompt-area" class="card">
+      <h3 id="prompt-title">Choose a prompt above</h3>
+      <p id="prompt-text" class="prompt-text">When you select a prompt type, it will appear here.</p>
+    </section>
+
+    <section class="writer card">
+      <div class="writer-toolbar">
+        <span id="timer" class="timer" aria-live="polite">Timer: off</span>
+        <span id="wc" class="word-count" aria-live="polite">Words: 0</span>
+        <button class="button small" id="downloadDraft">Download .txt</button>
+        <button class="button small outline" id="clearDraft">Clear</button>
+      </div>
+      <textarea id="draft" rows="18" placeholder="Begin drafting here…"></textarea>
+    </section>
+
+    <section class="disclaimer">
+      <h3>Reminder</h3>
+      <p>This Writing Lab is for practice and skill‑building; always follow your teacher’s guidance and your district’s policies.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 FAST PM3 ELA Coach</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Writing prompts (original)
+    const ARGUMENT_PROMPTS = [
+      "Should public funds for urban greening prioritize the hottest, least‑shaded neighborhoods first? Write an essay arguing your position, using logical reasoning and relevant evidence.",
+      "Do schools benefit from later start times? Argue your position with clear reasoning and evidence.",
+      "Should communities restrict short‑term rentals to protect long‑term housing? Argue your position."
+    ];
+    const INFO_PROMPTS = [
+      "Explain how coastal dunes function and why communities guide their movement with boardwalks and native plants.",
+      "Inform readers about how tree canopies can reduce urban heat and what metrics cities can use to measure success.",
+      "Explain how flexible planning can improve outcomes in complex projects, using concrete examples."
+    ];
+
+    (function initWriting() {
+      const promptTitle = document.getElementById('prompt-title');
+      const promptText = document.getElementById('prompt-text');
+      const draft = document.getElementById('draft');
+      const wc = document.getElementById('wc');
+
+      document.querySelectorAll('[data-wtype]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const type = btn.getAttribute('data-wtype');
+          const pool = type === 'argument' ? ARGUMENT_PROMPTS : INFO_PROMPTS;
+          const prompt = pool[Math.floor(Math.random()*pool.length)];
+          promptTitle.textContent = type === 'argument' ? 'Argumentative Prompt' : 'Informative/Explanatory Prompt';
+          promptText.textContent = prompt;
+          draft.focus();
+        });
+      });
+
+      // Word counter
+      draft.addEventListener('input', () => {
+        const words = draft.value.trim().split(/\s+/).filter(Boolean);
+        wc.textContent = "Words: " + (words.length || 0);
+        localStorage.setItem('writing_draft', draft.value);
+      });
+
+      // Restore saved draft
+      const saved = localStorage.getItem('writing_draft');
+      if (saved) {
+        draft.value = saved;
+        const words = draft.value.trim().split(/\s+/).filter(Boolean);
+        wc.textContent = "Words: " + (words.length || 0);
+      }
+    })();
+  </script>
+</body>
+</html>
+``
+/* ========= Core Theme (Blue Tone) ========= */
+:root{
+  --primary:#1E4D8A;   /* deep blue */
+  --secondary:#0E2A47; /* navy */
+  --accent:#5BA1E6;    /* light blue */
+  --bg:#F4F7FB;        /* soft background */
+  --surface:#FFFFFF;   /* cards */
+  --ok:#1b8c4a;
+  --warn:#b17a00;
+  --danger:#b23a48;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--secondary);
+  line-height:1.6;
+}
+
+.skip-link{
+  position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;
+}
+.skip-link:focus{position:static;width:auto;height:auto;padding:8px;background:#fff;border:2px solid var(--primary)}
+
+.site-header{
+  background:linear-gradient(135deg,var(--secondary),var(--primary));
+  color:#fff;padding:14px 18px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;
+}
+.brand{display:flex;gap:12px;align-items:center}
+.logo-circle{width:40px;height:40px;border-radius:50%;background:var(--accent);color:#06203a;font-weight:700;display:grid;place-items:center}
+.subtitle{margin:0;color:#d9ecff;font-size:.95rem}
+.top-nav a{color:#eaf5ff;text-decoration:none;margin-left:14px;font-weight:600}
+.top-nav a[aria-current="page"]{text-decoration:underline}
+.top-nav a:hover{color:#fff}
+
+.container{max-width:980px;margin:0 auto;padding:22px}
+.hero{background:var(--surface);padding:22px;border-radius:10px;box-shadow:0 6px 20px rgba(14,42,71,.08)}
+.hero.compact{padding:16px}
+
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.button{
+  border:none;border-radius:8px;padding:12px 20px;font-weight:700;cursor:pointer;
+  background:var(--primary);color:#fff;
+  box-shadow:0 4px 12px rgba(30,77,138,.2);
+}
+.button:hover{background:var(--accent);color:#06203a}
+.button.outline{background:transparent;border:2px solid var(--primary);color:var(--primary)}
+.button.outline:hover{border-color:var(--accent);color:#06203a}
+.button.small{padding:8px 14px;font-size:.95rem}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--surface);padding:18px;border-radius:10px;box-shadow:0 6px 20px rgba(14,42,71,.08)}
+.card h3{margin-top:4px}
+
+.link-list{padding-left:18px}
+.note{font-size:.9rem;color:#333}
+
+.practice-root{margin-top:20px}
+.item{background:var(--surface);border-left:4px solid var(--primary);padding:16px;border-radius:10px;margin:12px 0}
+.item h4{margin:0 0 6px 0}
+.passagetext{white-space:pre-wrap;background:#f7fbff;border:1px solid #d7e8fb;padding:12px;border-radius:8px}
+.choices{display:grid;gap:8px;margin-top:10px}
+.choice{display:flex;gap:10px;align-items:flex-start;background:#f9fbfe;border:1px solid #e3eefc;padding:10px;border-radius:8px;cursor:pointer}
+.choice input{margin-top:3px}
+.hottext span[data-selectable]{padding:2px 4px;border-radius:6px;cursor:pointer}
+.hottext span[data-selectable].sel{background:#fff1a6;box-shadow:inset 0 0 0 2px #f0d45a}
+.tablematch{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tablematch .row{display:grid;grid-template-columns:1fr;gap:6px}
+.tablematch select{width:100%;padding:8px}
+
+.inline-input{width:100%;padding:10px;border:1px solid #cfe0f6;border-radius:8px}
+.feedback{margin-top:6px;font-weight:700}
+.correct{color:var(--ok)}
+.incorrect{color:var(--danger)}
+
+.writer .writer-toolbar{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.timer{font-weight:700;color:var(--primary)}
+.word-count{font-weight:700}
+
+.site-footer{padding:24px;text-align:center;color:#5b7898}
+.disclaimer{margin-top:18px;background:#eef5ff;border:1px solid #d5e7ff;padding:14px;border-radius:10px}
